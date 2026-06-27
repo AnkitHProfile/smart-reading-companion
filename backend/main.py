@@ -24,7 +24,7 @@ HF_TOKEN = os.environ.get("HF_TOKEN")                           # optional if yo
 HF_MODEL = os.environ.get("HF_MODEL", "facebook/bart-large-cnn")
 LOCAL_MODEL = os.environ.get("LOCAL_MODEL", "sshleifer/distilbart-cnn-12-6")
 BACKEND_MODE = os.environ.get("SUMMARIZER_BACKEND", "auto").lower()  # auto | hf | local
-REQUEST_TIMEOUT = int(os.environ.get("REQUEST_TIMEOUT", "60"))
+REQUEST_TIMEOUT = int(os.environ.get("REQUEST_TIMEOUT", "40"))
 MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "4"))           # parallel chunk summarization
 MAX_INPUT_CHARS = int(os.environ.get("MAX_INPUT_CHARS", "60000"))  # hard cap to protect latency
 
